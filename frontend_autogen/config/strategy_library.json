@@ -1,0 +1,39 @@
+{
+  "strategies": [
+    {
+      "name": "baseline_fast",
+      "mode": "fast",
+      "params": {
+        "lookback_window": 96,
+        "denoise_factor": 0.1,
+        "prompt_focus": "trend"
+      },
+      "avg_mse": 0.05,
+      "description": "这是一个快速的基准策略，采用中等的降噪因子和趋势聚焦。适用于数据变化不大的情况。"
+    },
+    {
+      "name": "baseline_enhanced",
+      "mode": "enhanced",
+      "params": {
+        "lookback_window": 96,
+        "denoise_factor": 0.2,
+        "prompt_focus": "seasonality"
+      },
+      "avg_mse": 0.04,
+      "description": "这是一个增强版的基准策略，采用较强的降噪因子和季节性聚焦。适用于具有季节性波动的时间序列数据。"
+    }
+  ],
+  "history": [
+    {
+      "name": "evolved_1",
+      "mode": "fast",
+      "params": {
+        "lookback_window": 72,
+        "denoise_factor": 0.3,
+        "prompt_focus": "volatility"
+      },
+      "avg_mse": 0.03,
+      "description": "这是一个新生成的策略，聚焦于波动性并采用更强的降噪因子，表现优于基准策略。"
+    }
+  ]
+}

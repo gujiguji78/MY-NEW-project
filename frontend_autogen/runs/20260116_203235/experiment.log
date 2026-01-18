@@ -1,0 +1,18 @@
+2026-01-16 20:32:35,074 - INFO - [main.py:68] - >>> Starting Experiment ID: 20260116_203235
+2026-01-16 20:32:35,074 - INFO - [main.py:69] - Global Seed: 42
+2026-01-16 20:32:35,074 - INFO - [main.py:77] - Connecting to Backend: http://localhost:8000 ...
+2026-01-16 20:32:35,084 - INFO - [main.py:84] - Backend connection established.
+2026-01-16 20:32:35,084 - INFO - [main.py:92] - Loaded Strategy Memory. Current strategies count: 2
+2026-01-16 20:32:35,084 - INFO - [main.py:104] - Loading data from: C:\Users\gujiguji\PycharmProjects\frontend_autogen\data/*.csv
+2026-01-16 20:32:35,214 - INFO - [main.py:117] - >>> Starting Main Loop (Champion vs Challenger)...
+2026-01-16 20:32:35,215 - INFO - [main.py:123] - --- Processing File: weather.csv ---
+2026-01-16 20:33:05,784 - ERROR - [main.py:148] - Error processing C:\Users\gujiguji\PycharmProjects\frontend_autogen\data\weather.csv: 'Orchestrator' object has no attribute '_calculate_real_mse'
+Traceback (most recent call last):
+  File "C:\Users\gujiguji\PycharmProjects\frontend_autogen\src\main.py", line 127, in main
+    final_strategy, metrics = orchestrator.run_cycle(window_data)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gujiguji\PycharmProjects\frontend_autogen\src\orchestrator.py", line 101, in run_cycle
+    mse_champ = self._calculate_real_mse(series_data, res_champ.get("prediction", []))
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Orchestrator' object has no attribute '_calculate_real_mse'
+2026-01-16 20:33:05,786 - INFO - [main.py:152] - Experiment finished. Processed 0 windows.

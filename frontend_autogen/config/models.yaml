@@ -1,0 +1,40 @@
+# models.yaml
+models:
+  deepseek_chat:
+    description: "DeepSeek Chat Model for conversational tasks"
+    provider: "DeepSeek"  # 模型提供商
+    api_url: "https://api.deepseek.ai/v1/chat"  # DeepSeek Chat 的 API 端点
+    api_key: "${DEEPSEEK_API_KEY}"  # 环境变量中的 API key
+    timeout: 60  # 请求超时设置，单位为秒
+    model: "deepseek-chat-v1"  # 模型名称
+    temperature: 0.0  # 固定温度参数以确保确定性推理
+    max_tokens: 1024  # 最大 token 数量
+    price:
+      prompt_price_per_1k: 0.01  # 示例价格
+      completion_token_price_per_1k: 0.01  # 示例价格
+
+  deepseek_reason:
+    description: "DeepSeek Reasoning Model for reasoning and logic tasks"
+    provider: "DeepSeek"
+    api_url: "https://api.deepseek.ai/v1/reason"  # DeepSeek Reason 的 API 端点
+    api_key: "${DEEPSEEK_API_KEY}"
+    timeout: 60
+    model: "deepseek-reason-v1"  # 模型名称
+    temperature: 0.0  # 确保确定性输出
+    max_tokens: 1024
+    price:
+      prompt_price_per_1k: 0.01  # 示例价格
+      completion_token_price_per_1k: 0.01  # 示例价格
+
+  qwenmax:
+    description: "QwenMax Model for complex reasoning and analysis"
+    provider: "Qwen"
+    api_url: "https://api.qwenmax.ai/v1/analyze"  # QwenMax 的 API 端点
+    api_key: "${QWENMAX_API_KEY}"  # 环境变量中的 API key
+    timeout: 60
+    model: "qwenmax-v2"  # 模型名称
+    temperature: 0.0  # 固定温度参数
+    max_tokens: 1024
+    price:
+      prompt_price_per_1k: 0.01  # 示例价格
+      completion_token_price_per_1k: 0.01  # 示例价格

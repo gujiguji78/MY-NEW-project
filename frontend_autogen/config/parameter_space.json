@@ -1,0 +1,55 @@
+{
+  "lookback_window": {
+    "min": 24,
+    "max": 192,
+    "default": 96,
+    "description": "输入历史长度，用于每次预测时使用的过去时间步数。此参数对于时间序列预测任务非常重要，决定了模型利用多少过去的数据进行预测。取值范围在24到192之间，默认值为96。"
+  },
+  "denoise_factor": {
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.1,
+    "description": "Laplace平滑因子的强度。0.0表示不使用平滑，而1.0表示最大平滑。通过平滑去除数据中的噪声，有助于改善模型的预测性能。"
+  },
+  "prompt_focus": {
+    "values": ["trend", "seasonality", "volatility"],
+    "default": "trend",
+    "description": "模型生成策略时的侧重点。可以选择关注数据的趋势（trend）、季节性（seasonality）或波动性（volatility）。根据数据的特点，选择不同的侧重点会影响模型的表现。"
+  },
+  "max_tokens": {
+    "min": 256,
+    "max": 2048,
+    "default": 1024,
+    "description": "生成的最大token数。这个参数决定了每次API请求的最大返回长度，默认值1024通常足够生成完整的策略描述。"
+  },
+  "temperature": {
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "description": "控制生成策略的随机性。温度为0.0时，模型输出是确定性的；随着温度增大，输出将变得更随机和富有创意。"
+  },
+  "epsilon": {
+    "min": 0.01,
+    "max": 1.0,
+    "default": 0.1,
+    "description": "用于epsilon-greedy强化学习策略中的epsilon值，控制探索（exploration）和利用（exploitation）之间的平衡。较低的epsilon倾向于利用已知策略，而较高的epsilon则鼓励探索新的策略。"
+  },
+  "batch_size": {
+    "min": 8,
+    "max": 64,
+    "default": 32,
+    "description": "批处理大小，用于训练或推理时处理的数据量。较大的批量可以加快计算过程，但需要更多的内存。"
+  },
+  "learning_rate": {
+    "min": 0.0001,
+    "max": 0.01,
+    "default": 0.001,
+    "description": "模型训练的学习率，控制每次参数更新的步幅。较大的学习率可能导致训练不稳定，而较小的学习率则会导致收敛较慢。"
+  },
+  "ensemble_weight": {
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.5,
+    "description": "集成学习模型的权重。如果使用集成学习，这个参数决定了各个模型预测结果的相对重要性。默认值0.5表示对所有模型结果赋予相等的权重。"
+  }
+}

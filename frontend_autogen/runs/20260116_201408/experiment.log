@@ -1,0 +1,11 @@
+2026-01-16 20:14:08,838 - INFO - [main.py:68] - >>> Starting Experiment ID: 20260116_201408
+2026-01-16 20:14:08,839 - INFO - [main.py:69] - Global Seed: 42
+2026-01-16 20:14:08,839 - INFO - [main.py:77] - Connecting to Backend: http://localhost:8000 ...
+2026-01-16 20:14:08,954 - INFO - [main.py:84] - Backend connection established.
+2026-01-16 20:14:08,955 - INFO - [main.py:92] - Loaded Strategy Memory. Current strategies count: 2
+2026-01-16 20:14:08,955 - INFO - [main.py:104] - Loading data from: C:\Users\gujiguji\PycharmProjects\frontend_autogen\data/*.csv
+2026-01-16 20:14:09,105 - INFO - [main.py:117] - >>> Starting Main Loop (Champion vs Challenger)...
+2026-01-16 20:14:09,105 - INFO - [main.py:123] - --- Processing File: weather.csv ---
+2026-01-16 20:15:01,117 - INFO - [main.py:137] - Winner Strategy: enhanced
+2026-01-16 20:15:01,117 - INFO - [main.py:138] - Result metrics: MSE=35889.66342050557
+2026-01-16 20:15:01,117 - INFO - [main.py:152] - Experiment finished. Processed 1 windows.

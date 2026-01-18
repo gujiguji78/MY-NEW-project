@@ -1,0 +1,35 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="autogen" />
+          <option value="openai" />
+          <option value="pandas" />
+          <option value="numpy" />
+          <option value="scikit-learn" />
+          <option value="statsmodels" />
+          <option value="scipy" />
+          <option value="prophet" />
+          <option value="darts" />
+          <option value="pyyaml" />
+          <option value="matplotlib" />
+          <option value="plotly" />
+          <option value="seaborn" />
+          <option value="requests" />
+          <option value="httpx" />
+          <option value="tqdm" />
+          <option value="joblib" />
+          <option value="fastapi" />
+          <option value="uvicorn" />
+          <option value="sqlalchemy" />
+          <option value="jupyter" />
+          <option value="ipykernel" />
+          <option value="black" />
+          <option value="flake8" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
