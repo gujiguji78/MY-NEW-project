@@ -1,0 +1,50 @@
+model_name: "BackendToolkit_Qwen"
+seed: 42
+
+runtime:
+  ckpt_path: "checkpoints/pretrained_model.pth"
+
+device:
+  prefer_cuda: true
+  amp: true
+
+data:
+  train_glob: "data/train/weather.csv"
+  val_glob: "data/val/weather.csv"
+  test_glob: "data/test/weather.csv"
+  time_col: "date"
+  normalize: "zscore"
+  dropna: true
+
+task:
+  seq_len: 96
+  horizon: 96
+
+model:
+  input_dim: null   # 自动推断（会变成所有数值列数量）
+
+laplace:
+  hidden_dim: 32
+  window: 16
+
+tcn:
+  channels: [32, 64, 128]
+  kernel_size: 3
+  dropout: 0.1
+  output_size: 64
+
+llm:
+  enabled: true              # ✅ Stage1 默认 false，Stage2 / API 你再改 true
+  model_path: "C:/hf_models/Qwen2.5-1.5B-Instruct"
+  local_files_only: true
+  trust_remote_code: true
+  d_model: 1536
+  amp_dtype: "fp16"
+  max_llm_tokens: 128          # 可选：截断 token 省显存
+
+training:
+  epochs: 20
+  batch_size: 32
+  learning_rate: 0.00005
+  weight_decay: 0.0001
+  grad_clip: 1.0

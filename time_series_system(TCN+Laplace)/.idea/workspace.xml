@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c0570a8c-8c45-4b64-bc40-00a1ba35661d" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/api/model_loader.py" beforeDir="false" afterPath="$PROJECT_DIR$/api/model_loader.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/server.py" beforeDir="false" afterPath="$PROJECT_DIR$/api/server.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/checkpoints/pretrained_model.pth" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/config.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/test/ETTh1.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/test/ETTh2.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/test/ETTm1.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/test/ETTm2.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/test/behind_electricity.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/test/electricity.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/test/exchange_rate.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/test/middle_electricity.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/test/traffic.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/test/weather.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/train/ETTh1.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/train/ETTh2.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/train/ETTm1.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/train/ETTm2.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/train/behind_electricity.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/train/electricity.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/train/exchange_rate.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/train/middle_electricity.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/train/traffic.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/train/weather.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/val/ETTh1.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/val/ETTh2.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/val/ETTm1.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/val/ETTm2.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/val/behind_electricity.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/val/electricity.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/val/exchange_rate.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/val/middle_electricity.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/val/traffic.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/val/weather.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/models/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/ensemble_model.py" beforeDir="false" afterPath="$PROJECT_DIR$/models/ensemble_model.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/laplace_encoder.py" beforeDir="false" afterPath="$PROJECT_DIR$/models/laplace_encoder.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/llm_adapter.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/tcn_model.py" beforeDir="false" afterPath="$PROJECT_DIR$/models/tcn_model.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run.py" beforeDir="false" afterPath="$PROJECT_DIR$/run.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/training/data_loader.py" beforeDir="false" afterPath="$PROJECT_DIR$/training/data_loader.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/training/evaluate_test.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/training/finetune_llm_real.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/training/metrics.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/training/pretrain_tcn.py" beforeDir="false" afterPath="$PROJECT_DIR$/training/pretrain_tcn.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;gujiguji78&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/gujiguji78/STAR-Forecast.git&quot;,
+    &quot;accountId&quot;: &quot;a0562a48-f5f7-486f-a89a-cdef9d63b6e9&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="37rnRxWKzLSozaAxDTAuCQ42uqJ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;laplace-tcn-llm&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/gujiguji/PycharmProjects/time_series_system(TCN+Laplace)&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\gujiguji\PycharmProjects\time_series_system(TCN+Laplace)" />
+      <recent name="C:\Users\gujiguji\PycharmProjects\time_series_system(TCN+Laplace)\data" />
+      <recent name="C:\Users\gujiguji\PycharmProjects\time_series_system(TCN+Laplace)\data\train" />
+      <recent name="C:\Users\gujiguji\PycharmProjects\time_series_system(TCN+Laplace)\data\test" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-PY-252.27397.106" />
+        <option value="bundled-python-sdk-4e2b1448bda8-9a97661f3031-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.27397.106" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="c0570a8c-8c45-4b64-bc40-00a1ba35661d" name="更改" comment="" />
+      <created>1767670052329</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1767670052329</updated>
+      <workItem from="1767670053456" duration="2482000" />
+      <workItem from="1767676228239" duration="22554000" />
+      <workItem from="1767702308333" duration="43000" />
+      <workItem from="1768011815186" duration="1866000" />
+      <workItem from="1768099959995" duration="12705000" />
+      <workItem from="1768128778359" duration="27000" />
+      <workItem from="1768128822394" duration="9830000" />
+      <workItem from="1768217353866" duration="928000" />
+      <workItem from="1768264143818" duration="2287000" />
+      <workItem from="1768287789338" duration="4424000" />
+      <workItem from="1768305574218" duration="1218000" />
+      <workItem from="1768350001672" duration="597000" />
+      <workItem from="1768354475623" duration="61000" />
+      <workItem from="1768357126510" duration="20204000" />
+      <workItem from="1768390241039" duration="1368000" />
+      <workItem from="1768437236701" duration="10000" />
+      <workItem from="1768537810632" duration="7322000" />
+      <workItem from="1768559204732" duration="1442000" />
+      <workItem from="1768560693675" duration="5789000" />
+      <workItem from="1768610630260" duration="4701000" />
+      <workItem from="1768695941745" duration="1653000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
